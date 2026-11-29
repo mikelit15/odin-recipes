@@ -22,6 +22,14 @@ These are brief recipe outlines. Some entries name a group of ingredients or say
 
 A single CSS rule centers the photos. The ingredients and directions share a blue border, and the stromboli photo has its own size rule. Following a recipe link loads a different HTML file, so no JavaScript, database or server session is involved.
 
+## Read the quiche directions beside the ingredient list
+
+From the index choose **Quiche** and scroll below the photograph. “Cheeses” appears once in the ingredient list. The directions split its use across two stages. Step 2 adds feta and half a cup of cheddar to the vegetables. Step 4 adds the remaining cheese after the first 15 minutes of baking. The final instruction gives a visual cue to look for in the center. The page gives no oven temperature.
+
+![The quiche recipe’s ingredient list and five numbered steps, including when to add the remaining cheese.](docs/screenshots/quiche-directions.png)
+
+To trace the navigation in the source, open `recipes/quiche.html`. Its **Home** link points one folder up to `../index.html`. In the browser, that link returns to the menu for Lasagna, Quiche and Stromboli.
+
 ## Open locally
 
 Download the repository and open [index.html](index.html) in a browser. Keep the folders together so the relative links continue to work.
