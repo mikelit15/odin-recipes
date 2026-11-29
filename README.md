@@ -10,6 +10,18 @@ Choose **Lasagna** to see the dish pictured above. Its six steps take you from m
 
 The home page and recipes are ordinary HTML files. Each recipe links to the same CSS file, so a stylesheet change applies across the collection. Photographs load from the repository's images folder. To add a dish, copy a recipe page, replace its photo and lists, and add the new link to the home page. [Recipe pages](recipes) · [Stylesheet](styles.css) · [Photos](images)
 
+## What is in the cookbook
+
+| Dish | Ingredients and directions you'll find |
+| --- | --- |
+| Lasagna | Noodles, meat, cheeses and sauce ingredients. The assembly and resting steps are separate from preparing the filling. |
+| Quiche | A pie shell with vegetables, eggs, milk and cheese. The directions have you sauté the vegetables, add the egg mixture and finish baking until the center sets. |
+| Stromboli | Pizza dough with meat, peppers, onion and mozzarella. Four short steps cover preheating, cooking the beef, rolling the dough and baking. |
+
+These are brief recipe outlines. Some entries name a group of ingredients or say to preheat the oven without specifying quantities or a temperature. For someone learning HTML, the contrast between the unordered ingredient list and the ordered cooking instructions is visible directly on each page. [Quiche](recipes/quiche.html) · [Stromboli](recipes/stromboli.html)
+
+A single CSS rule centers the photos. The ingredients and directions share a blue border, and the stromboli photo has its own size rule. Following a recipe link loads a different HTML file, so no JavaScript, database or server session is involved.
+
 ## Open locally
 
 Download the repository and open [index.html](index.html) in a browser. Keep the folders together so the relative links continue to work.
